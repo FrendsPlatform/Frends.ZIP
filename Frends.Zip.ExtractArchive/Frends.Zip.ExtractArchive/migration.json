@@ -1,0 +1,19 @@
+[
+  {
+    "Task": "Frends.Zip.ExtractArchive",
+    "Migrations": [
+      {
+        "Version": "2.0.0",
+        "Description": "Move the 1.x UnzipInputProperties and UnzipOptions parameters to Input and Options.",
+        "Migration": [
+          { "Type": "Copy", "Source": "UnzipInputProperties.SourceFile", "Target": "Input.SourceFile" },
+          { "Type": "Copy", "Source": "UnzipInputProperties.Password", "Target": "Input.Password" },
+          { "Type": "Copy", "Source": "UnzipInputProperties.DestinationDirectory", "Target": "Input.DestinationDirectory" },
+          { "Type": "Copy", "Source": "UnzipOptions.DestinationFileExistsAction", "Target": "Options.DestinationFileExistsAction" },
+          { "Type": "Copy", "Source": "UnzipOptions.CreateDestinationDirectory", "Target": "Options.CreateDestinationDirectory" },
+          { "Type": "Copy", "Source": "UnzipOptions.DeleteZipFileAfterExtract", "Target": "Options.DeleteZipFileAfterExtract" },
+        ]
+      }
+    ]
+  }
+]

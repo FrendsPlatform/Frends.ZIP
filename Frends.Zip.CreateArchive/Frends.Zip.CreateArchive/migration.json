@@ -1,0 +1,24 @@
+[
+  {
+    "Task": "Frends.Zip.CreateArchive",
+    "Migrations": [
+      {
+        "Version": "2.0.0",
+        "Description": "Move the 1.x Source and Destination parameters under Input and rename Source.Directory, Destination.Directory and Destination.FileName to SourceDirectory, DestinationDirectory and DestinationFileName.",
+        "Migration": [
+          { "Type": "Copy", "Source": "Source.SourceType", "Target": "Input.SourceType" },
+          { "Type": "Copy", "Source": "Source.Directory", "Target": "Input.SourceDirectory" },
+          { "Type": "Copy", "Source": "Source.FileMask", "Target": "Input.FileMask" },
+          { "Type": "Copy", "Source": "Source.IncludeSubFolders", "Target": "Input.IncludeSubFolders" },
+          { "Type": "Copy", "Source": "Source.FlattenFolders", "Target": "Input.FlattenFolders" },
+          { "Type": "Copy", "Source": "Source.FilePathsList", "Target": "Input.FilePathsList" },
+          { "Type": "Copy", "Source": "Source.RemoveZippedFiles", "Target": "Input.RemoveZippedFiles" },
+          { "Type": "Copy", "Source": "Destination.Directory", "Target": "Input.DestinationDirectory" },
+          { "Type": "Copy", "Source": "Destination.FileName", "Target": "Input.DestinationFileName" },
+          { "Type": "Copy", "Source": "Destination.Password", "Target": "Input.Password" },
+          { "Type": "Copy", "Source": "Destination.RenameDuplicateFiles", "Target": "Input.RenameDuplicateFiles" }
+        ]
+      }
+    ]
+  }
+]
