@@ -16,7 +16,7 @@
             CS1591, <!-- StyleCop SA1602 already enforces documentation for enum members -->
         </NoWarn>
         <GenerateDocumentationFile>true</GenerateDocumentationFile>
-        <Version>2.1.0</Version>
+        <Version>2.2.0</Version>
         <Description>Task for extracting ZIP archives.</Description>
         <PackageProjectUrl>https://frends.com/</PackageProjectUrl>
         <RepositoryUrl>https://github.com/FrendsPlatform/Frends.ZIP/tree/main/Frends.Zip.ExtractArchive</RepositoryUrl>
@@ -31,6 +31,10 @@
             <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
         </None>
         <AdditionalFiles Include="FrendsTaskMetadata.json" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <Content Include="migration.json" PackagePath="/" Pack="true" />
     </ItemGroup>
 
     <ItemGroup>
